@@ -1,6 +1,6 @@
 cask "airscanner" do
-  version "1.0.0"
-  sha256 "5b7cfe90a9e812969ba82122c9d6cec19fd354b16381f015bb99237901a0f01d"
+  version "1.1.0"
+  sha256 "b05168a073c044bc28998d5d8ab135b9656e9a54e9bf3c4d58ae1efc349f8e47"
 
   url "https://github.com/pandora0667/AirScanner/releases/download/v#{version}/AirScanner-#{version}-arm64.dmg"
   name "AirScanner"
